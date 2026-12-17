@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/yashkumar13">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&duration=3200&pause=900&color=8B7CFF&center=true&vCenter=true&width=640&lines=I+ship+products+end+to+end%3A+idea+%E2%86%92+code+%E2%86%92+users;Next.js+%C2%B7+React+Native+%C2%B7+Supabase+%C2%B7+Python;Built+a+movie+map+of+14k%2B+titles+for+web+%2B+Android;Built+a+hand-gesture+desktop+app+for+Windows+%2B+Linux" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&duration=3200&pause=900&color=8B7CFF&center=true&vCenter=true&width=640&lines=I+ship+products+end+to+end%3A+idea+%E2%86%92+code+%E2%86%92+users;Next.js+%C2%B7+React+Native+%C2%B7+Supabase+%C2%B7+Python;Built+Binjo%3A+your+friends%27+movie+taste+as+one+shared+map;Built+a+hand-gesture+desktop+app+for+Windows+%2B+Linux" alt="Typing intro"/>
   </a>
 </p>
 
@@ -24,7 +24,7 @@ I take products from a blank page to real users: product decisions, UI, backend,
 <table>
   <tr>
     <td align="center" width="25%"><h3>2</h3>products shipped<br/><sub>web + Android, Windows + Linux</sub></td>
-    <td align="center" width="25%"><h3>14k+</h3>titles on an interactive map<br/><sub>custom physics, WebGL &amp; Skia</sub></td>
+    <td align="center" width="25%"><h3>14k+</h3>titles on a live taste map<br/><sub>shared, colour-coded maps for friend groups</sub></td>
     <td align="center" width="25%"><h3>~10 ms</h3>per frame hand-gesture AI<br/><sub>on a plain laptop CPU</sub></td>
     <td align="center" width="25%"><h3>Every push</h3>tested &amp; deployed by CI<br/><sub>web, OTA phone updates, installers</sub></td>
   </tr>
@@ -38,13 +38,14 @@ I take products from a blank page to real users: product decisions, UI, backend,
 <tr>
 <td width="50%" valign="top">
 
-#### 🎬 [Binjo](https://movie-it-eight.vercel.app): social movie &amp; series tracker
-A movie map like an Obsidian graph: titles as dots, linked by franchise, keywords and recommendations. Built for friends to track, rate and recommend. **Web + Android from one TypeScript codebase.**
+#### 🎬 [Binjo](https://movie-it-eight.vercel.app): see your friends' taste as a map
+Most trackers are lists. **Binjo is a map.** Every film and series is a dot, linked to others by franchise, story keywords and recommendations, like an Obsidian graph you can fly around. **Web + Android from one TypeScript codebase.**
 
-- Physics-driven map of 14k+ titles from a 23k-title catalogue (WebGL on web, Skia on phone)
-- Friend crews, shared rooms with movie-night voting, live notifications
-- Taste-based home feed, episode tracker, where-to-watch, list importer
-- Monorepo; CI typechecks, tests, deploys web and pushes OTA app updates
+**🗺️ The Map:** 14k+ titles laid out by a custom physics engine (WebGL on web, Skia on phone, 60 fps). Pick a mood and the map fills with matching titles around a daily pick. Tap a dot and its neighbourhood lights up.
+
+**🎟️ Screening Rooms:** the signature feature. A room merges a friend group's lists into **one shared map, coloured by person**, so you can *see* where tastes overlap. Filter by "watched by all", "nobody has seen" or "I haven't but a friend has", then run movie night: suggest → vote → spin.
+
+Also: friend crews with taste-match %, recommendations, live notifications, episode tracker, where-to-watch and an import-anything list importer. CI typechecks, tests, deploys the web and pushes over-the-air app updates on every push.
 
 `Next.js` `React Native` `Expo` `Supabase` `PostgreSQL` `Edge Functions` `Turborepo` `Vercel`
 
