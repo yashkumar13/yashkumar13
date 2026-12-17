@@ -70,6 +70,24 @@ Wave at the webcam to switch windows, minimise everything, flip browser tabs, op
 </tr>
 <tr>
 <td colspan="2" align="center">
+<img src="assets/binjo-map.png" width="100%" alt="Binjo mood map"/>
+<br/><sub>🗺️ Binjo's map: pick a mood, every dot is a title, lines are franchise, story and recommendation links</sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<img src="assets/binjo-room.png" width="100%" alt="Binjo Screening Room map"/>
+<br/><sub>🎟️ A Screening Room: two friends' lists on one map, coloured by person, with "watched by all of us" / "I haven't, my crew has" filters</sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<img src="assets/binjo-home.png" width="100%" alt="Binjo home"/>
+<br/><sub>Binjo home: a daily slider picked from your taste, plus your watchlist</sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
 <img src="assets/swipe-switcher-home.png" width="80%" alt="Swipe Switcher app"/>
 <br/><sub>Swipe Switcher: press play and wave</sub>
 </td>
