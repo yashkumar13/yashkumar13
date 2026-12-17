@@ -17,7 +17,8 @@
 
 ### 👋 About me
 
-Electronics &amp; Communication Engineering at **SVNIT Surat**, and I love building things people actually use.
+**B.Tech, Electronics &amp; Communication Engineering, SVNIT Surat (2025).** Working full-time as a developer since June 2025, and building my own products on the side.
+I love building things people actually use.
 I take products from a blank page to real users: product decisions, UI, backend, data, CI/CD and releases.
 
 <table>
