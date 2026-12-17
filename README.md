@@ -1,58 +1,116 @@
-<h1 align="center">Hi 👋, I'm Yash Kumar</h1>
-<h3 align="center">A passionate FullStack developer from India</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6d6afe,100:a35cff&height=190&section=header&text=Yash%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20web%20%C2%B7%20mobile%20%C2%B7%20desktop&descAlignY=58&descSize=18" alt="Yash Kumar"/>
 
-## 🚀 About Me
-I am Yash Kumar, a Full Stack Web Developer with a keen interest in learning programming and web development. Currently, I am a student of Electronics and Communication Engineering at Sardar Vallabhbhai National Institute of Technology, Surat. My passion lies in continuously enhancing my technical skills and staying updated with the latest advancements in the technology sector.
-
-## 📚 Currently Learning 
-I am currently immersed in the world of Data Structures and Algorithms (DSA), recognizing its importance for solving complex problems and writing efficient code. By mastering DSA, I aim to strengthen my ability to develop optimized, scalable solutions and tackle diverse technical challenges with precision.
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yashkumar13&label=Profile%20views&color=0e75b6&style=flat" alt="yashkumar13" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=yashkumar13" alt="yashkumar13" /></a> </p>
-
-- 🌱 I’m currently learning **MERN Stack**
-
-- 📫 How to reach me **13102003y@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/linkedin.com/in/yash-kumar13" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/yash-kumar13" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/13102003y" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="13102003y" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/13102003y" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="13102003y" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/yashkumar13">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&duration=3200&pause=900&color=8B7CFF&center=true&vCenter=true&width=640&lines=I+ship+products+end+to+end%3A+idea+%E2%86%92+code+%E2%86%92+users;Next.js+%C2%B7+React+Native+%C2%B7+Supabase+%C2%B7+Python;Built+a+movie+map+of+14k%2B+titles+for+web+%2B+Android;Built+a+hand-gesture+desktop+app+for+Windows+%2B+Linux" alt="Typing intro"/>
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://linkedin.com/in/yash-kumar13"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:13102003y@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://leetcode.com/13102003y"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="https://auth.geeksforgeeks.org/user/13102003y"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yashkumar13&show_icons=true&locale=en&layout=compact" alt="yashkumar13" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yashkumar13&show_icons=true&locale=en" alt="yashkumar13" /></p>
+### 👋 About me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yashkumar13&" alt="yashkumar13" /></p>
+Electronics &amp; Communication Engineering at **SVNIT Surat**, and I love building things people actually use.
+I take products from a blank page to real users: product decisions, UI, backend, data, CI/CD and releases.
 
+<table>
+  <tr>
+    <td align="center" width="25%"><h3>2</h3>products shipped<br/><sub>web + Android, Windows + Linux</sub></td>
+    <td align="center" width="25%"><h3>14k+</h3>titles on an interactive map<br/><sub>custom physics, WebGL &amp; Skia</sub></td>
+    <td align="center" width="25%"><h3>~10 ms</h3>per frame hand-gesture AI<br/><sub>on a plain laptop CPU</sub></td>
+    <td align="center" width="25%"><h3>Every push</h3>tested &amp; deployed by CI<br/><sub>web, OTA phone updates, installers</sub></td>
+  </tr>
+</table>
 
+---
 
+### 🚀 Featured projects
 
+<table>
+<tr>
+<td width="50%" valign="top">
 
+#### 🎬 [Binjo](https://movie-it-eight.vercel.app): social movie &amp; series tracker
+A movie map like an Obsidian graph: titles as dots, linked by franchise, keywords and recommendations. Built for friends to track, rate and recommend. **Web + Android from one TypeScript codebase.**
 
+- Physics-driven map of 14k+ titles from a 23k-title catalogue (WebGL on web, Skia on phone)
+- Friend crews, shared rooms with movie-night voting, live notifications
+- Taste-based home feed, episode tracker, where-to-watch, list importer
+- Monorepo; CI typechecks, tests, deploys web and pushes OTA app updates
 
+`Next.js` `React Native` `Expo` `Supabase` `PostgreSQL` `Edge Functions` `Turborepo` `Vercel`
 
+**[▶ Live site](https://movie-it-eight.vercel.app)**
 
+</td>
+<td width="50%" valign="top">
 
+#### ✋ [Swipe Switcher](https://github.com/yashkumar13/swipe-switcher): control your PC with hand gestures
+Wave at the webcam to switch windows, minimise everything, flip browser tabs, open apps or lock the screen. **Windows + Linux, fully offline.**
 
+- Real-time gesture recognition with MediaPipe, ~10 ms/frame
+- Accident-proofing from HCI research: engage-first, return-stroke lock, nearest hand only, arm-arc and closing-hand filters (51 unit tests)
+- Polished Qt app with remappable gestures and app launching
+- Windows installer, Linux `.deb`, in-app updates, all released by CI
 
-<!--
-**yashkumar13/yashkumar13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+`Python` `MediaPipe` `OpenCV` `Qt / PySide6` `PyInstaller` `Inno Setup` `GitHub Actions`
 
-Here are some ideas to get you started:
+**[⬇ Download](https://github.com/yashkumar13/swipe-switcher/releases/latest)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<img src="assets/swipe-switcher-home.png" width="80%" alt="Swipe Switcher app"/>
+<br/><sub>Swipe Switcher: press play and wave</sub>
+</td>
+</tr>
+</table>
+
+---
+
+### 💼 What I bring to a team
+
+- **Product sense:** I build from real user feedback, ship small and iterate fast (dozens of releases in days).
+- **Full ownership:** database schema, security (row-level security), APIs, UI and mobile, then CI/CD and release.
+- **Quality habits:** typed code, automated tests, reproducing bugs as tests before fixing them, careful rollbacks.
+- **Performance:** made a 14k-node graph smooth on phones and shaved database queries from seconds to milliseconds.
+
+---
+
+### 🧰 Tech stack
+
+<p>
+<img src="https://skillicons.dev/icons?i=ts,js,python,cpp,c,react,nextjs,tailwind,nodejs,express,supabase,postgres,mongodb,mysql,qt,opencv,git,githubactions,vercel,linux&perline=10" alt="Tech stack"/>
+</p>
+
+---
+
+### 📈 GitHub activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yashkumar13&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashkumar13&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=yashkumar13&hide_border=true&theme=tokyonight" alt="GitHub streak"/>
+</p>
+
+---
+
+### 🎯 Right now
+
+- 🔨 Shipping new features to **Binjo** and **Swipe Switcher** every week
+- 🧠 Sharpening **data structures &amp; algorithms** on LeetCode
+- 🤝 **Open to opportunities and collaborations.** Reach me on [LinkedIn](https://linkedin.com/in/yash-kumar13) or by [email](mailto:13102003y@gmail.com)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:a35cff,100:6d6afe&height=110&section=footer" alt=""/>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=yashkumar13&label=Profile%20views&color=8b7cff&style=flat" alt="Profile views"/></p>
