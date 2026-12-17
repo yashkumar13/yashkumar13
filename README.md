@@ -41,7 +41,7 @@ I take products from a blank page to real users: product decisions, UI, backend,
 #### 🎬 [Binjo](https://movie-it-eight.vercel.app): see your friends' taste as a map
 Most trackers are lists. **Binjo is a map.** Every film and series is a dot, linked to others by franchise, story keywords and recommendations, like an Obsidian graph you can fly around. **Web + Android from one TypeScript codebase.**
 
-**🗺️ The Map:** 14k+ titles laid out by a custom physics engine (WebGL on web, Skia on phone, 60 fps). Pick a mood and the map fills with matching titles around a daily pick. Tap a dot and its neighbourhood lights up.
+**🗺️ The Map:** 14k+ titles laid out by a custom physics engine (WebGL on web, Skia on phone). Pick a mood and the map fills with matching titles around a daily pick. Tap a dot and its neighbourhood lights up.
 
 **🎟️ Screening Rooms:** the signature feature. A room merges a friend group's lists into **one shared map, coloured by person**, so you can *see* where tastes overlap. Filter by "watched by all", "nobody has seen" or "I haven't but a friend has", then run movie night: suggest → vote → spin.
 
