@@ -17,7 +17,7 @@
 
 ### 👋 About me
 
-**B.Tech, Electronics &amp; Communication Engineering, SVNIT Surat (2025).** Working full-time as a developer since June 2025, and building my own products on the side.
+**B.Tech, Electronics &amp; Communication Engineering, SVNIT Surat (2025).** Working full-time as a **full-stack developer** since June 2025, and building my own products on the side.
 I love building things people actually use.
 I take products from a blank page to real users: product decisions, UI, backend, data, CI/CD and releases.
 
@@ -103,6 +103,13 @@ Wave at the webcam to switch windows, minimise everything, flip browser tabs, op
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=yashkumar13&hide_border=true&theme=tokyonight" alt="GitHub streak"/>
 </p>
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yashkumar13/yashkumar13/output/snake-dark.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/yashkumar13/yashkumar13/output/snake.svg" alt="Contribution snake"/>
+</picture>
 
 ---
 
